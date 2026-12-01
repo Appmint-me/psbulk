@@ -1,0 +1,10 @@
+# psbulk input file — one Play Store app id per line.
+# Lines starting with # are ignored. Duplicates are handled automatically.
+# Full URLs like https://play.google.com/store/apps/details?id=com.foo are also accepted.
+# Only ids that are NOT already in the local cache will be fetched on each run.
+
+com.spotify.music
+com.whatsapp
+com.instagram.android
+com.google.android.gm
+com.spotify.myapplication

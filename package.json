@@ -1,0 +1,21 @@
+{
+  "name": "psbulk",
+  "version": "1.0.0",
+  "description": "Cache-aware bulk Google Play metadata harvester with local JSON API + web UI",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "serve": "node app.js --serve",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "google-play-scraper": "10.1.4"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "13.2.0"
+  }
+}
